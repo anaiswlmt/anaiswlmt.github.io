@@ -6,7 +6,7 @@ width:70%;
 body {
 	margin: 0;
 	padding: 0;
-	background-color: #5A70E8; 
+	background-color: #58B5D6; 
 	font-family: 'Montserrat', sans-serif;
 	font-size: 16px;
 }
@@ -18,7 +18,7 @@ body {
 }
 
 .presentation img {
-  width: 120px;   /* plus fiable que % ici */
+  width: 120px;   
   height: auto;
 }
 
@@ -35,7 +35,7 @@ ul {
 #entete-de-page {
 	padding: 5px;
 	height: 100px;
-	background-color:#4155C4;
+	background-color:#3990B3;
 	font-size: 32px;
 	font-weight: bold;
 	font-variant: small-caps;
@@ -43,13 +43,13 @@ ul {
 }
 #bloc-menu {
 	height: 36px;
-	background-color:#2F40A1;
+	background-color:#49AED6;
 	float: center;
 	color: white;
 }
 #contenu {
 	padding: 10px;
-	background-color:  #313E87;
+	background-color:  #49AED6;
 	color:#163880;
 } /* j'ai mis du bleu foncé sur la zone de contenu */ 
 #infos {

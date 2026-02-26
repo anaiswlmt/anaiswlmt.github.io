@@ -1,45 +1,38 @@
 ﻿<!DOCTYPE html>
 <html lang="fr">
-
 <head>
 	<title> Site d'Anais </title>
-	
+	<meta charset="utf-8" />
 	<link rel="stylesheet" href="style.css" type="text/css" />
 </head>
 
 <body>
 	<div id="entete-de-page"> 
-		<p> Site d'Anais <br/> </p>
+		<p> Accueil <br/> </p>
 	</div> 
 	
 	<table id="bloc-menu" border="1">
 	<tr>
-<th><a href="index.html"> Accueil </a></th>
+		<th><a href="index.html"> Accueil </a></th>
 		<th><a href="productions.html">Productions scolaires</a></th>
 		<th><a href="passions.html">Mes passions</a></th>
-		<th><a href="videos.html">Mes vidéos</a></th>
-		<th><a href="site.html">Mon site de rêve</a></th>
+		<th><a href="Videos.html">Mes vidéos</a></th>
+		<th><a href="monsitedereve.html" target = « blank » >Mon site de reve</a></th>
 		
 		
 	</tr>
 	</table> <br/> 
 	
-	<div class="presentation">
-  <img src="avatar.png" alt="ceci est mon avatar" class="arrondie">
-
-  <div class="texte-presentation">
-    <h2>Je me présente</h2>
-    <p>Je suis Anais Wilmot</p>
-			  </div>
-</div>
-			<!--on ajoute le lien où se trouve la musique -->
-
-<div>
-
+	<div id="contenu">
+		<h1> Accueil </h1>
+		<img src="avatar.png" alt="mon_avatar" width="10%" height="25%" class="arrondie" >
+		<h2> Je me présente, je suis Anais Wilmot, j'ai 14 ans, je suis en classe de seconde 7.</h2>
+		<p> Quand je ne suis pas au lycée j'aime lire, cuisiner et surtout faire de la GR ( Gymnastique rythmique ). Plus tard, j'aimerai devenir professeur des écoles car j'adore le contact avec les enfants.  <br/>
+			<div><!--on ajoute le lien où se trouve la musique -->
 <audio  id="zic"src="music.mp3"></audio>
 <!--on nomme les boutons et leur statut -->
 <div>
-<a href="javascript:void(0)" onclick="changeState(0)" class="bouton hover">PLAY</a>
+<a href="javascript:void(0)" onclick="changeState(0)" class="bouton">PLAY</a>
 <a href="javascript:void(0)" onclick="changeState(1)" class="bouton">PAUSE</a>
 <a href="javascript:void(0)" onclick="changeState(2)" class="bouton active">STOP</a>
 </div>
@@ -69,15 +62,15 @@ audio.currentTime = 0;
 		<div id="infos">
 			<h3> A lire aussi: </h3>
 			<ul>
-				<li> <a href="passions.html">Mes passions</a> </li>
-				<li><a href="https://www.puissance-zelda.com/">Puissance Zelda</a> </li> <!-- lien relatif --!>
+				<li> <a href="passions.html"> Mes passions</a> </li>
+				<li> <th> <a href=https://sites.google.com/site/wattrelosgrs/ target= « blank » >Mon club sportif</a>  </li>
 			</ul>
 		</div>
 	</div> <br/> 
 	
 	<div id="pied-de-page">
-		<p> Projet SNT - Dernière mise à jour : 15/12/2025 <br/>
-		Les textes et images utilisés n'engagent que son auteur : </p>
+		<p> Projet SNT - Dernière mise à jour : 23/02/2026 <br/>
+		Les textes et images utilisés n'engagent que son auteur : Anais </p>
 	</div> <br/> 
 
 </body>
