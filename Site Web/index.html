@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<title> Site d'Anais </title>
+	<meta charset="utf-8" />
+	<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+	<div id="entete-de-page"> 
+		<p> Accueil <br/> </p>
+	</div> 
+	
+	<table id="bloc-menu" border="1">
+	<tr>
+		<th><a href="index.html"> Accueil </a></th>
+		<th><a href="productions.html">Productions scolaires</a></th>
+		<th><a href="passions.html">Mes passions</a></th>
+		<th><a href="Videos.html">Mes vidéos</a></th>
+		<th><a href="site-de-reve/index.html">Mon site de rêve</a></th>
+		
+		
+	</tr>
+	</table> <br/> 
+	
+	<div id="contenu">
+		<h1> Accueil </h1>
+		<img src="avatar.png" alt="mon_avatar" width="10%" height="25%" class="arrondie" >
+		<h2> Je me présente, je suis Anais Wilmot, j'ai 14 ans, je suis en classe de seconde 7.</h2>
+		<p> Quand je ne suis pas au lycée j'aime lire, cuisiner et surtout faire de la GR ( Gymnastique rythmique ). Plus tard, j'aimerai devenir professeur des écoles car j'adore le contact avec les enfants.  <br/>
+			<div><!--on ajoute le lien où se trouve la musique -->
+<audio  id="zic"src="music.mp3"></audio>
+<!--on nomme les boutons et leur statut -->
+<div>
+<a href="javascript:void(0)" onclick="changeState(0)" class="bouton">PLAY</a>
+<a href="javascript:void(0)" onclick="changeState(1)" class="bouton">PAUSE</a>
+<a href="javascript:void(0)" onclick="changeState(2)" class="bouton active">STOP</a>
+</div>
+<!--on écrit les variable du script -->
+<script>
+<!--on attribue valeur et fonction de chaque bouton -->
+function changeState(x){
+let boutons = document.querySelectorAll(".bouton");
+let audio = document.querySelector("#zic");
+for(let i =0; i<boutons.length; i++){
+boutons[i].classList.remove("active");
+}
+boutons[x].classList.add("active");
+if(x == 0){
+audio.play();
+}
+if(x == 1){
+audio.pause();
+}
+if(x == 2){
+audio.pause();
+audio.currentTime = 0;
+}
+}
+</script></div>
+		<hr>
+		<div id="infos">
+			<h3> A lire aussi: </h3>
+			<ul>
+				<li> <a href="passions.html"> Mes passions</a> </li>
+				<li> <th> <a href=https://sites.google.com/site/wattrelosgrs/ target= « blank » >Mon club sportif</a>  </li>
+			</ul>
+		</div>
+	</div> <br/> 
+	
+	<div id="pied-de-page">
+		<p> Projet SNT - Dernière mise à jour : 23/02/2026 <br/>
+		Les textes et images utilisés n'engagent que son auteur : Anais </p>
+	</div> <br/> 
+
+</body>
+
+</html>
